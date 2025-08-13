@@ -1,0 +1,44 @@
+<html>
+<head>
+    <title>Register to Buy a Product</title>
+</head>
+<body>
+    <h1>Product Purchase</h1>
+    <form action="http://www.reliscon.com/wp-login.php" method="POST">
+        <!-- Full Name -->
+         <p>
+            <label for="fullName">Full Name:</label><br>
+            <input type="text" id="fullName" name="fullName" size="30" required>
+         </p>
+
+
+         <!-- Email --> https://doi.org/10.1007/978-3-322-86101-6 24
+          <p>
+            <label for="email">Email:</label><br>
+            <input type="email" id="email" name="email" size="30" required>
+          </p>
+
+          <!-- Product Name -->
+          <p>
+            <label for="product">Product Name:</label><br>
+            <input type="text" id="product" name="product" size="30" required>
+          </p>
+
+          <!-- Payment Method-->
+           <p>
+            <label for="paymentMethod">Payment Method:</label><br>
+            <select id="paymentMethod" name="paymentMethod" required>
+                <option value="">--Select--</option>
+                <option value="creditCard">Credit Card</option>
+                <option value="paypal">PayPal</option>
+                <option value="bankTransfer">Bank Transfer</option>
+            </select>
+        </p>
+
+        <!--Submit Button-->
+        <p>
+            <input type="submit" value="Submit">
+        </p>
+    </form>
+</body>
+</html>
